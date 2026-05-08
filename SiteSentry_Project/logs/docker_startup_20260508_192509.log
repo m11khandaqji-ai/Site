@@ -1,0 +1,24 @@
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;36m🤖 SITESENTRY ROBOT - DOCKER STARTUP 🤖[0m
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;34m[INFO][0m Project directory: /home/fablab5/Desktop/SiteSentry_Project
+[2026-05-08 19:25:09] [0;34m[INFO][0m Log file: /home/fablab5/Desktop/SiteSentry_Project/logs/docker_startup_20260508_192509.log
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;36mChecking Docker Container[0m
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;34m[INFO][0m Checking if ros2_robot container exists...
+[2026-05-08 19:25:09] [0;32m[✓][0m Container 'ros2_robot' found
+[2026-05-08 19:25:09] [0;32m[✓][0m Container is already running
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;36mEnsuring ROS 2 is Installed in Docker[0m
+[2026-05-08 19:25:09] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:09] [0;34m[INFO][0m Checking ROS 2 installation in container...
+[2026-05-08 19:25:09] [1;33m[!][0m ROS 2 not found, installing in background...
+[2026-05-08 19:25:09] [0;34m[INFO][0m This may take 10-15 minutes. Check logs with: tail -f /home/fablab5/Desktop/SiteSentry_Project/logs/docker_startup_20260508_192509.log
+[2026-05-08 19:25:10] [0;34m[INFO][0m ROS 2 installation started in background
+[2026-05-08 19:25:10] [0;34m[INFO][0m You can continue, but wait for installation to complete before running nodes
+[2026-05-08 19:25:10] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:10] [0;36mStarting Robot System[0m
+[2026-05-08 19:25:10] [0;36m════════════════════════════════════════════════════[0m
+[2026-05-08 19:25:10] [0;34m[INFO][0m Entering Docker container and starting systems...
+[2026-05-08 19:25:10] [0;34m[INFO][0m This command sources ROS 2 then starts all components
